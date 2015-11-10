@@ -1,5 +1,3 @@
-Inline HTML Sprite Task
-
 ```js
 gulp.task('sprite', function (done) {
 	var svgstore = require('gulp-svgstore');
